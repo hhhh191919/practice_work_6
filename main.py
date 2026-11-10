@@ -42,6 +42,7 @@ def create_manual():
 
 
 def create_auto():
+    # создание массива автоматически
     global array_2d, rows, cols
     if rows == 0 or cols == 0:
         print("Сначала задайте размер массива.")
@@ -79,7 +80,6 @@ def view_array():
         print("Текущий массив:")
         print(array_2d)
 
-# ---------------------------
 
 def func_13():
     global array_2d
