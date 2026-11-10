@@ -82,6 +82,7 @@ def view_array():
 
 
 def func_13():
+    # функция находит среднее арифметическое каждого из столбцов
     global array_2d
     if array_2d is None:
         print("Массив еще не создан")
