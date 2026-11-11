@@ -1,13 +1,14 @@
-"""Practice 4 vvpd"""
+"""practice 4"""
 import numpy as np
 import random
+
 
 array_2d = None
 rows = 0
 cols = 0
 
 def input_size():
-    # введение размера массива пользователем
+    """введение размера массива пользователем"""
     global rows, cols
     try:
         rows = int(input("Введите количество строк (высота): "))
@@ -21,8 +22,8 @@ def input_size():
 
 
 def create_manual():
-    # создание массива вручную
-    global array_2d, rows, cols
+    """создание массива вручную"""
+    global array_2d
     if rows == 0 or cols == 0:
         print("Сначала задайте размер массива.")
         return
@@ -42,8 +43,7 @@ def create_manual():
 
 
 def create_auto():
-    # создание массива автоматически
-    global array_2d, rows, cols
+    global array_2d
     if rows == 0 or cols == 0:
         print("Сначала задайте размер массива.")
         return
@@ -52,8 +52,8 @@ def create_auto():
 
 
 def create_backwards():
-    # создание массива вручную
-    global array_2d, rows, cols  # why we are using global to rows and cols?
+    """создание массива вручную"""
+    global array_2d
     if rows == 0 or cols == 0:
         print("Сначала задайте размер массива.")
         return
@@ -82,7 +82,6 @@ def view_array():
 
 
 def func_13():
-    # функция находит среднее арифметическое каждого из столбцов
     global array_2d
     if array_2d is None:
         print("Массив еще не создан")
@@ -161,7 +160,8 @@ def func_25():
             max_sum = current_sum/cols
             max_row_index = i
 
-    print(f"Строка {max_row_index + 1} с максимальным среднеарифметическим значением: {max_sum: .2f}")
+    print(f"Строка {max_row_index + 1} с максимальным среднеарифметическим "
+          f"значением: {max_sum: .2f}")
 
 
 def functions_menu():
@@ -175,7 +175,7 @@ def functions_menu():
 
         choice = input("\nВыберете пункт (а-е): \n").lower()
 
-        if choice == "a": func_13()
+        if choice == "а": func_13()
         elif choice == "б": func_14()
         elif choice == "в": func_18()
         elif choice == "г": func_20()
